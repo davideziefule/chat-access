@@ -241,6 +241,12 @@ button:hover {
     border-color: var(--accent-color);
 }
 
+button:hover.primary {
+    background-color: transparent;
+    border-color: var(--accent-color);
+    color: var(--text-color);
+}
+
 form {
     margin: 1.5rem 0;
 }
