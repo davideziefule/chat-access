@@ -1,0 +1,322 @@
+/* CSS Variables */
+:root {
+    /* Colors */
+    --primary-color: #D4AF37;
+    --accent-color: #C5A059;
+    --background-color: #0A0A0A;
+    --text-color: #FFFFFF;
+
+    /* Typography */
+    --heading-font: "Playfair Display", serif;
+    --body-font: "Inter", sans-serif;
+
+    /* Layout */
+    --max-width: 1100px;
+    --section-spacing: 2rem;
+
+    /* Borders */
+    --border-radius: 8px;
+}
+
+/* General Styles */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    height: 100%;
+    color: var(--text-color);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+/* Sections */
+section {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+h2 {
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+/* Color Palette */
+.color-palette {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.color-box {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border-radius: 6px;
+    border: 1px solid var(--accent-color);
+}
+
+.color-box p {
+    margin: 0.3rem;
+}
+
+.primary {
+    background-color: var(--primary-color);
+}
+
+.accent {
+    background-color: var(--accent-color);
+}
+
+.background {
+    background-color: var(--background-color);
+    border: 1px solid var(--accent-color);
+}
+
+.text {
+    background-color: var(--text-color);
+}
+
+.secondary {
+    background-color: transparent;
+    border: 1px solid var(--accent-color);
+    color: var(--text-color);
+}
+
+/* Typography Examples */
+.font-example {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    border-left: 4px solid var(--accent-color);
+}
+
+.heading-sample {
+    font-family: var(--heading-font);
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.body-sample {
+    font-family: var(--body-font);
+    color: var(--text-color);
+}
+
+/* Wireframes */
+.wireframe {
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.wireframe img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+    border: 1px solid var(--accent-color);
+}
+
+nav {
+    margin: 1rem 0;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem;
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 0.5rem;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    color: var(--accent-color);
+}
+
+a:active {
+    color: var(--primary-color);
+}
+
+nav a.active {
+    font-weight: bold;
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    font-family: var(--body-font);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button.secondary {
+    background-color: transparent;
+    color: var(--text-color);
+    border-color: var(--accent-color);
+}
+
+button:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+form {
+    margin: 1.5rem 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    border: 1px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+main {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+section {
+    margin-bottom: var(--section-spacing);
+    padding: 1.25rem;
+    border-radius: var(--border-radius);
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+section img {
+    display: block;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer p {
+    margin: 0.5rem;
+}
+
+/* Responsive Design */
+@media screen and (min-width: 768px) {
+    main {
+        padding: 2rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+
+    .wireframe img {
+        max-width: 85%;
+    }
+}
